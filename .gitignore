@@ -1,0 +1,6 @@
+# Catatan kerja lokal, bukan bagian situs
+AGENTS.md
+DESIGN.md
+.agents/
+anti-slop/
+_shots/

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontak dan komplain | Biro SDM &amp; Kepegawaian Universitas Muhammadiyah Makassar</title>
+  <meta name="description" content="Alamat, telepon, email, jam layanan, dan formulir komplain atau saran Biro SDM &amp; Kepegawaian Universitas Muhammadiyah Makassar.">
+  <link rel="icon" type="image/png" href="assets/img/lambang-unismuh.png">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo-sdm-blue-320.png" width="320" height="110" alt="Biro SDM Universitas Muhammadiyah Makassar, beranda">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <div class="nav-panel" id="site-nav">
+        <nav aria-label="Utama">
+          <ul class="nav-list">
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="index.html#layanan">Layanan</a></li>
+            <li><a href="statistik.html">Statistik</a></li>
+            <li><a href="index.html#berita">Berita</a></li>
+            <li><a href="kontak.html" aria-current="page">Kontak</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn--gold" href="kontak.html#komplain">Kirim komplain</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten">
+    <div class="wrap hero">
+      <div class="page-photo on-dark">
+        <img src="assets/img/kampus-balai-sidang.jpg" width="1280" height="720" fetchpriority="high" alt="">
+        <h1>Kontak dan komplain</h1>
+        <p>Datang ke kantor Biro SDM, telepon, atau kirim komplain dan saran lewat formulir di bawah.</p>
+      </div>
+    </div>
+
+    <section class="section wrap" aria-labelledby="h-info">
+      <div class="contact-grid">
+        <div>
+          <h2 class="h2" id="h-info">Informasi kontak</h2>
+          <dl class="info-list">
+            <div>
+              <dt>Alamat</dt>
+              <dd><address>Gedung Menara Iqra Universitas Muhammadiyah Makassar, lantai 2 kiri<br>Jl. Sultan Alauddin No. 259, Kota Makassar, 90221</address></dd>
+            </div>
+            <div>
+              <dt>Jam layanan</dt>
+              <dd>Senin sampai Sabtu, 09.00 sampai 16.00</dd>
+            </div>
+            <div>
+              <dt>Telepon</dt>
+              <dd><a class="text-link" href="tel:+62411860837">0411-860837</a> / <a class="text-link" href="tel:+62411860132">0411-860132</a></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a class="text-link" href="mailto:sdm.unismuh@unismuh.ac.id">sdm.unismuh@unismuh.ac.id</a><br><a class="text-link" href="mailto:sdm@unismuh.ac.id">sdm@unismuh.ac.id</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div id="komplain">
+          <h2 class="h2">Komplain atau saran</h2>
+          <p class="lead">Pesan Anda dikirim lewat aplikasi email di perangkat Anda ke sdm.unismuh@unismuh.ac.id.</p>
+          <form class="form" id="form-komplain" action="mailto:sdm.unismuh@unismuh.ac.id" method="post" enctype="text/plain" novalidate>
+            <div class="field">
+              <label for="nama">Nama</label>
+              <input id="nama" name="nama" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="telp">Telp/WhatsApp <span class="hint">(boleh dikosongkan)</span></label>
+              <input id="telp" name="telp" type="tel" autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="pesan">Komplain atau saran</label>
+              <textarea id="pesan" name="pesan" required></textarea>
+            </div>
+            <div>
+              <button class="btn btn--solid" type="submit">Kirim lewat email</button>
+            </div>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="lokasi" aria-labelledby="h-lokasi">
+      <div class="section-head">
+        <h2 id="h-lokasi">Lokasi</h2>
+      </div>
+      <div class="map-frame map-frame--wide">
+        <iframe src="https://maps.google.com/maps?q=unismuh%20makassar&amp;t=m&amp;z=15&amp;output=embed&amp;iwloc=near" width="600" height="450" title="Peta lokasi Universitas Muhammadiyah Makassar" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <p class="map-link"><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=unismuh+makassar" target="_blank" rel="noopener">Buka di Google Maps</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="wrap footer-grid">
+      <div>
+        <img class="footer-logo" src="assets/img/logo-sdm-white.png" width="300" height="103" loading="lazy" alt="Biro SDM Universitas Muhammadiyah Makassar">
+        <address>
+          Gedung Menara Iqra, lantai 2 kiri<br>
+          Jl. Sultan Alauddin No. 259, Kota Makassar, 90221
+        </address>
+        <dl class="footer-contact">
+          <div><dt>Jam layanan</dt><dd>Senin sampai Sabtu, 09.00 sampai 16.00</dd></div>
+          <div><dt>Telepon</dt><dd><a href="tel:+62411860837">0411-860837</a> / <a href="tel:+62411860132">0411-860132</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:sdm.unismuh@unismuh.ac.id">sdm.unismuh@unismuh.ac.id</a></dd></div>
+        </dl>
+      </div>
+      <div>
+        <h2>Biro lainnya</h2>
+        <ul>
+          <li>Biro Kemahasiswaan</li>
+          <li><a href="http://helpdesk.unismuh.ac.id/" target="_blank" rel="noopener">Biro Rektorat</a></li>
+          <li>Biro Teknologi Informasi</li>
+          <li>Biro Pengembangan Sumber Daya Manusia</li>
+          <li>Biro Auditor</li>
+          <li>Biro Keuangan</li>
+        </ul>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <h2>Halaman</h2>
+        <ul>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="index.html#layanan">Layanan</a></li>
+          <li><a href="statistik.html">Statistik</a></li>
+          <li><a href="index.html#berita">Berita</a></li>
+          <li><a href="kontak.html">Kontak dan komplain</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="wrap copyright">&copy; 2026 Biro SDM &amp; Kepegawaian, Universitas Muhammadiyah Makassar</p>
+  </footer>
+</body>
+</html>
