@@ -726,31 +726,63 @@ button:disabled { cursor: not-allowed; }
   overflow: hidden;
 }
 
+/* Pita batik: motif geometris di atas, zigzag di bawahnya. */
+.site-footer::before {
+  content: "";
+  display: block;
+  height: 46px;
+  background:
+    url("../img/batik-zigzag.svg") left bottom / 12px 18px repeat-x,
+    url("../img/batik-motif.svg") left top / 28px 28px repeat-x,
+    linear-gradient(180deg, #1d6fb4 0%, var(--blue) 55%, var(--navy) 100%);
+}
+
+@media (max-width: 619px) {
+  .site-footer::before {
+    height: 36px;
+    background-size: 9.33px 14px, 22px 22px, auto;
+  }
+}
+
+.site-footer { font-size: 0.875rem; line-height: 1.5; }
+
 .footer-grid {
   display: grid;
-  gap: 1.75rem;
-  padding-block: clamp(1.75rem, 4vw, 2.75rem) 1rem;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: 1.25rem 1.5rem;
+  padding-block: 1.25rem 1rem;
 }
 
-@media (min-width: 900px) {
-  .footer-grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr) minmax(0, 0.8fr); gap: 2.5rem; }
+.footer-grid > :nth-child(-n + 2) { grid-column: 1 / -1; }
+
+@media (min-width: 620px) {
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-grid > :nth-child(-n + 2) { grid-column: auto; }
 }
 
-.footer-logo { width: 170px; margin-bottom: 0.75rem; }
-.footer-contact { display: grid; gap: 0.6rem; margin-top: 0.9rem; }
+@media (min-width: 1000px) {
+  .footer-grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 0.7fr); gap: 2rem; }
+}
+
+.footer-logo { width: 120px; margin-bottom: 0.5rem; }
+.footer-contact { display: grid; gap: 0.45rem; }
 .footer-contact dt { font-size: 0.8125rem; color: #cbd0e8; }
 .footer-contact dd { font-weight: 600; }
 .site-footer address { font-style: normal; color: #cbd0e8; }
 .site-footer p { color: #cbd0e8; }
-.site-footer h2 { margin-bottom: 0.5rem; font-size: 1rem; letter-spacing: 0; }
-.site-footer li { color: #cbd0e8; padding-block: 0.25rem; }
-.site-footer a { color: var(--white); text-underline-offset: 0.2em; }
-.site-footer a:hover { color: var(--gold); }
+/* Judul setinggi logo, supaya isi keempat kolom mulai di garis yang sama. */
+.site-footer h2 { display: flex; align-items: center; min-height: 41px; margin-bottom: 0.5rem; font-size: 0.95rem; letter-spacing: 0; }
+.site-footer li { color: #cbd0e8; padding-block: 0.15rem; }
+.site-footer a { color: var(--white); text-decoration: none; text-underline-offset: 0.2em; }
+.site-footer a:hover { color: var(--gold); text-decoration: underline; }
+/* Hanya satu biro yang punya tautan, jadi garis bawah menandainya di antara teks biasa. */
+.site-footer li a[href^="http"] { text-decoration: underline; text-decoration-color: rgba(255, 255, 255, 0.5); }
 .footer-nav a { display: inline-block; }
 
 .copyright {
-  padding-bottom: 0.75rem;
-  font-size: 0.875rem;
+  padding-block: 0.6rem;
+  font-size: 0.8125rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 /* Halaman dalam */
