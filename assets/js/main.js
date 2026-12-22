@@ -116,6 +116,7 @@
         );
         oldZoom?.cancel();
         leave.onfinish = () => old.classList.remove("is-leaving");
+        ensure((i + 1) % list.length);
       };
       if (target.complete && target.naturalWidth) {
         swap();
@@ -322,7 +323,7 @@
     const build = (post) => {
       const media = post._embedded?.["wp:featuredmedia"]?.[0];
       const sizes = media?.media_details?.sizes || {};
-      const pick = (...urls) => urls.find(trusted) || "assets/img/kampus-hero.jpg";
+      const pick = (...urls) => urls.find(trusted) || "assets/img/kampus-hero.webp";
       const img = make("img", {
         src: pick(sizes.medium?.source_url, media?.source_url),
         width: 300,

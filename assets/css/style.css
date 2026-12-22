@@ -245,6 +245,8 @@ button:disabled { cursor: not-allowed; }
   text-align: center;
   border-radius: var(--r-panel);
   overflow: hidden;
+  /* Pratinjau buram 24 px supaya hero tidak kosong sebelum foto asli tiba. */
+  background: var(--navy) url("data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAACwBACdASoYAA8APtFUo0uoJKMhsAgBABoJagCdMoGvti2WW+hXBqrs/sr93K6YAP6yMN3YDCURGWgiR1KfhVauAzdC+X81yzRhcej7/Uhm+3b+5Fl1OfcaF4fHkrpZq444lnDPXVN9uxCEP8iZBRUJlwYb52yRVZmim71xZLB2Tq9EASJzP7qWu+HV4Dp0F3g0eWZHX8xYGLWWvh/k1VBQMI5PH+9/5+7BD2NYHviTPqRxUcbXfQxfOd65xP2OEAAAAA==") center / cover;
 }
 
 .hero-slides { position: absolute; inset: 0; z-index: -2; }
