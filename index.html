@@ -137,8 +137,8 @@
           <div class="about-photo">
             <img src="assets/img/kampus-udara.jpg" width="1280" height="720" loading="lazy" alt="Foto udara kampus Universitas Muhammadiyah Makassar: gedung menara, gedung kuliah berwarna biru, dan masjid berkubah biru">
             <div class="stats">
-              <div class="stat"><strong>252</strong><span>karyawan di 30 unit kerja</span></div>
-              <div class="stat"><strong>154 / 98</strong><span>laki-laki / perempuan</span></div>
+              <div class="stat"><strong data-count>252</strong><span>karyawan di 30 unit kerja</span></div>
+              <div class="stat"><strong data-count>154 / 98</strong><span>laki-laki / perempuan</span></div>
             </div>
           </div>
           <p class="source">Sumber: Statistik Karyawan Biro SDM, data 2022. <a class="text-link" href="statistik.html">Lihat tabel lengkap</a></p>
@@ -150,49 +150,60 @@
       <div class="news-head">
         <div>
           <h2 id="h-berita">Berita</h2>
-          <p class="lead">Berita terbaru Universitas Muhammadiyah Makassar dari news.unismuh.ac.id.</p>
+          <p class="lead">Berita dari SDM dan berita terbaru Universitas Muhammadiyah Makassar.</p>
         </div>
-        <a class="btn btn--solid" href="https://news.unismuh.ac.id/" target="_blank" rel="noopener">Lihat semua berita</a>
       </div>
 
-      <div class="news-highlight">
+      <div class="news-highlight" data-news-board>
         <article class="news-feature on-dark">
           <img src="assets/img/berita-1.jpg" width="1280" height="718" loading="lazy" alt="">
-          <p class="news-meta">Berita Utama &middot; <time datetime="2026-12-16">16 Desember 2026</time></p>
+          <span class="news-source">news.unismuh.ac.id</span>
+          <p class="news-meta"><time datetime="2026-12-16">16 Desember 2026</time></p>
           <h3><a href="https://news.unismuh.ac.id/2026/12/16/aspikom-sulselbar-perkuat-strategi-riset-dan-publikasi-dosen-ilmu-komunikasi/" target="_blank" rel="noopener">ASPIKOM Sulselbar Perkuat Strategi Riset dan Publikasi Dosen Ilmu Komunikasi</a></h3>
-          <p>Sejumlah proposal penelitian dosen gugur pada seleksi administrasi sebelum penelaah sempat menimbang gagasan di dalamnya. Persoalan itu mengemuka dalam lokakarya dosen ilmu komunikasi di Makassar, Selasa, 15 Desember 2026. Selain membahas cara menyiapkan proposal, para peserta menjajaki kemungkinan membiayai riset bersama.</p>
+          <p class="news-excerpt">Sejumlah proposal penelitian dosen gugur pada seleksi administrasi sebelum penelaah sempat menimbang gagasan di dalamnya.</p>
           <span class="news-more-cue" aria-hidden="true">Selengkapnya</span>
         </article>
 
-        <div class="news-list">
-          <article class="news-item">
-            <img src="assets/img/berita-2.jpg" width="720" height="387" loading="lazy" alt="">
-            <div>
-              <p class="news-meta">Berita Ilmiah &middot; <time datetime="2026-12-16">16 Desember 2026</time></p>
-              <h3><a href="https://news.unismuh.ac.id/2026/12/16/dosen-unismuh-diundang-qs-ikuti-survei-akademik-global-2027/" target="_blank" rel="noopener">Dosen Unismuh Diundang QS Ikuti Survei Akademik Global 2027</a></h3>
-            </div>
-          </article>
-          <article class="news-item">
-            <img src="assets/img/berita-3.jpg" width="720" height="405" loading="lazy" alt="">
-            <div>
-              <p class="news-meta">Berita Kampus &middot; <time datetime="2026-12-16">16 Desember 2026</time></p>
-              <h3><a href="https://news.unismuh.ac.id/2026/12/16/libatkan-200-mahasiswa-agribisnis-unismuh-gelar-praktik-lapang-di-pangkep/" target="_blank" rel="noopener">Libatkan 200 Mahasiswa, Agribisnis Unismuh Gelar Praktik Lapang di Pangkep</a></h3>
-            </div>
-          </article>
-          <article class="news-item">
-            <img src="assets/img/berita-4.jpg" width="719" height="937" loading="lazy" alt="">
-            <div>
-              <p class="news-meta">Berita Utama &middot; <time datetime="2026-12-14">14 Desember 2026</time></p>
-              <h3><a href="https://news.unismuh.ac.id/2026/12/14/pascasarjana-unismuh-dorong-riset-hukum-islam-berbasis-persoalan-lokal/" target="_blank" rel="noopener">Pascasarjana Unismuh Makassar Dorong Riset Hukum Islam Berbasis Persoalan Lokal</a></h3>
-            </div>
-          </article>
-          <article class="news-item">
-            <img src="assets/img/berita-5.jpg" width="720" height="405" loading="lazy" alt="">
-            <div>
-              <p class="news-meta">Perspektif &middot; <time datetime="2026-12-14">14 Desember 2026</time></p>
-              <h3><a href="https://news.unismuh.ac.id/2026/12/14/apa-itu-hoaks-akademisi-unismuh-jelaskan-penyebab-dampak-dan-cara-mencegahnya/" target="_blank" rel="noopener">Apa Itu Hoaks? Akademisi Unismuh Jelaskan Penyebab, Dampak, dan Cara Mencegahnya</a></h3>
-            </div>
-          </article>
+        <div class="news-side">
+          <h3 class="news-group news-group--sdm">Berita SDM</h3>
+          <div class="news-list" data-news="sdm"><!-- Berita SDM: isi dengan <article class="news-item"> seperti di daftar news.unismuh.ac.id. --></div>
+          <p class="news-empty">Belum ada berita dari SDM. Berita yang ditulis staf SDM akan tampil di sini.</p>
+
+          <div class="news-group-row">
+            <h3 class="news-group">Dari news.unismuh.ac.id</h3>
+            <a class="text-link" href="https://news.unismuh.ac.id/" target="_blank" rel="noopener">Lihat semua<span class="sr-only"> berita di news.unismuh.ac.id</span></a>
+          </div>
+          <div class="news-list" data-news="unismuh">
+            <article class="news-item" data-excerpt="Sejumlah proposal penelitian dosen gugur pada seleksi administrasi sebelum penelaah sempat menimbang gagasan di dalamnya.">
+              <img src="assets/img/berita-1.jpg" width="1280" height="718" loading="lazy" alt="">
+              <div>
+                <p class="news-meta">Berita Utama &middot; <time datetime="2026-12-16">16 Desember 2026</time></p>
+                <h4><a href="https://news.unismuh.ac.id/2026/12/16/aspikom-sulselbar-perkuat-strategi-riset-dan-publikasi-dosen-ilmu-komunikasi/" target="_blank" rel="noopener">ASPIKOM Sulselbar Perkuat Strategi Riset dan Publikasi Dosen Ilmu Komunikasi</a></h4>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="assets/img/berita-2.jpg" width="720" height="387" loading="lazy" alt="">
+              <div>
+                <p class="news-meta">Berita Ilmiah &middot; <time datetime="2026-12-16">16 Desember 2026</time></p>
+                <h4><a href="https://news.unismuh.ac.id/2026/12/16/dosen-unismuh-diundang-qs-ikuti-survei-akademik-global-2027/" target="_blank" rel="noopener">Dosen Unismuh Diundang QS Ikuti Survei Akademik Global 2027</a></h4>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="assets/img/berita-3.jpg" width="720" height="405" loading="lazy" alt="">
+              <div>
+                <p class="news-meta">Berita Kampus &middot; <time datetime="2026-12-16">16 Desember 2026</time></p>
+                <h4><a href="https://news.unismuh.ac.id/2026/12/16/libatkan-200-mahasiswa-agribisnis-unismuh-gelar-praktik-lapang-di-pangkep/" target="_blank" rel="noopener">Libatkan 200 Mahasiswa, Agribisnis Unismuh Gelar Praktik Lapang di Pangkep</a></h4>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="assets/img/berita-4.jpg" width="719" height="937" loading="lazy" alt="">
+              <div>
+                <p class="news-meta">Berita Utama &middot; <time datetime="2026-12-14">14 Desember 2026</time></p>
+                <h4><a href="https://news.unismuh.ac.id/2026/12/14/pascasarjana-unismuh-dorong-riset-hukum-islam-berbasis-persoalan-lokal/" target="_blank" rel="noopener">Pascasarjana Unismuh Makassar Dorong Riset Hukum Islam Berbasis Persoalan Lokal</a></h4>
+              </div>
+            </article>
+          </div>
+          <p class="news-status" role="status"></p>
         </div>
       </div>
     </section>

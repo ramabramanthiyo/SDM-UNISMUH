@@ -64,8 +64,8 @@
           <span class="seg-2" style="flex:98"></span>
         </div>
         <ul class="legend">
-          <li><i class="seg-1"></i>Laki-laki: 154</li>
-          <li><i class="seg-2"></i>Perempuan: 98</li>
+          <li><i class="seg-1"></i><span>Laki-laki: <span data-count>154</span></span></li>
+          <li><i class="seg-2"></i><span>Perempuan: <span data-count>98</span></span></li>
         </ul>
       </div>
 
@@ -78,13 +78,19 @@
           <span class="seg-3" style="flex:40"></span>
         </div>
         <ul class="legend">
-          <li><i class="seg-4"></i>SMA: 57</li>
-          <li><i class="seg-2"></i>D3: 13</li>
-          <li><i class="seg-1"></i>S1: 142</li>
-          <li><i class="seg-3"></i>S2: 40</li>
+          <li><i class="seg-4"></i><span>SMA: <span data-count>57</span></span></li>
+          <li><i class="seg-2"></i><span>D3: <span data-count>13</span></span></li>
+          <li><i class="seg-1"></i><span>S1: <span data-count>142</span></span></li>
+          <li><i class="seg-3"></i><span>S2: <span data-count>40</span></span></li>
         </ul>
       </div>
     </section>
+
+    <div class="unit-search field wrap">
+      <label for="cari-unit">Cari unit kerja di ketiga tabel</label>
+      <input type="search" id="cari-unit" autocomplete="off" placeholder="Contoh: Fakultas Teknik">
+      <p class="unit-status" id="cari-status" role="status"></p>
+    </div>
 
     <section class="table-block wrap" id="tabel-gender" aria-labelledby="cap-gender">
       <div class="table-wrap" role="region" aria-labelledby="cap-gender" tabindex="0">
